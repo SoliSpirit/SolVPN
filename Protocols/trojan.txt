@@ -1,2 +1,1 @@
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
-trojan://12012@47.242.93.89:12012?allowInsecure=1&sni=ali-hk.b-gfw.cfd#🇨🇳 Join+Telegram:@SolVPN 🇨🇳
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?allowInsecure=1&sni=msl-fl-100.marshonet.store&alpn=h2&type=grpc&serviceName=trgrpc#🇫🇮 Join+Telegram:@SolVPN 🇫🇮

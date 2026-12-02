@@ -1,2 +1,1 @@
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=/vless#🇫🇮 Join+Telegram:@SolVPN 🇫🇮
 trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?allowInsecure=1&sni=msl-fl-100.marshonet.store&alpn=h2&type=grpc&serviceName=trgrpc#🇫🇮 Join+Telegram:@SolVPN 🇫🇮

@@ -3,3 +3,6 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.19:23576?security=realit
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
+vless://ef22b988-a6d2-47cd-9da3-357b16ecc5df@193.27.90.186:443?sni=nl7.xt-game.top&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision&fp=firefox&security=tls#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@188.225.44.208:443?sni=origin.dgmasterai.org&alpn=h2%2Chttp/1.1&type=grpc&serviceName=rpc.v2.ObjectService&fp=ios&security=tls#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@data2.inboxlv.app:443?security=reality&type=tcp&packetEncoding=xudp&sni=data2.inboxlv.app&fp=firefox&flow=xtls-rprx-vision&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&encryption=none#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

@@ -1,1 +1,1 @@
-vless://92d67828-4c56-4795-af5a-f387651380dc@140.245.120.16:443?security=tls&type=ws&path=/&packetEncoding=xudp&sni=trackydev.site&fp=chrome#🇱🇰 Join+Telegram:@SolVPN 🇱🇰
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?&type=ws&headerType=none&host=free.nadun.store&path=%2F#🇱🇰 Join+Telegram:@SolVPN 🇱🇰

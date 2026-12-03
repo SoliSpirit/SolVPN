@@ -28,3 +28,4 @@ vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#🇻🇳 Join+
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://83e56eb0-0876-4647-8ff2-e408cf4247e3@DETUN.PRIMESELL.IR:3535?&security=tls&fp=chrome&sni=pars.aitseller.ir&type=ws&headerType=none&host=ttuit.aitseller.ir&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&type=tcp&packetEncoding=xudp&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&encryption=none#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?&type=ws&headerType=none&host=free.nadun.store&path=%2F#🇱🇰 Join+Telegram:@SolVPN 🇱🇰

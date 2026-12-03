@@ -1,0 +1,1 @@
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@188.225.38.82:443?sni=origin.dgmasterai.org&type=grpc&serviceName=rpc.v2.ObjectService&fp=firefox&security=tls#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

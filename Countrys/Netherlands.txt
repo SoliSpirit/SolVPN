@@ -10,3 +10,4 @@ vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@data6.inboxlv.app:443?encryption=no
 vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.92.143:443?security=reality&type=tcp&packetEncoding=xudp&sni=gpuger1.inboxlv.app&fp=ios&flow=xtls-rprx-vision&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&encryption=none#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoQ2diVW5NYW9BZlNndkU4SUtkbkd1@77.221.132.206:24759#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@153.56.231.163:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6bf329t.nl22.h1clayd.shop&fp=firefox&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&type=tcp&headerType=none#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

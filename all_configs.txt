@@ -148,3 +148,4 @@ vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&sec
 vless://7796bb7f-cf58-4ca4-8495-f306454dd38e@chunk.grg.digital:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=chunk.grg.digital&type=ws&headerType=none&host=chunk.grg.digital&path=%2Fassets%2Fchunk%2Fru-nl#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?security=none&type=ws&path=%2Fvless%2F&host=ov-germany1.09vpn.com&packetEncoding=xudp&encryption=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🇸🇦 Join+Telegram:@SolVPN 🇸🇦

@@ -152,3 +152,4 @@ vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?&secu
 vless://18fe142e-1522-47ae-af55-bd8daf627320@mail3.besttotaldns.com:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=mail3.besttotaldns.com&type=ws&headerType=none&host=mail3.besttotaldns.com&path=%2Fwo9a5v3jcz#🇫🇮 Join+Telegram:@SolVPN 🇫🇮
 trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?allowInsecure=1&sni=186.241.106.5#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=chrome&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none&host=c12d96t.es7.h1clayd.click&path=%2F#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#🇱🇰 Join+Telegram:@SolVPN 🇱🇰

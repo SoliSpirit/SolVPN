@@ -1,3 +1,4 @@
 vless://83e56eb0-0876-4647-8ff2-e408cf4247e3@DETUN.PRIMESELL.IR:3535?&security=tls&fp=chrome&sni=pars.aitseller.ir&type=ws&headerType=none&host=ttuit.aitseller.ir&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=670ed9f350bd8ee0&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?&security=tls&fp=chrome&sni=xray-bzvhnc.cranl.net&type=ws&headerType=none&host=xray-bzvhnc.cranl.net&path=%2Fvless#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?&type=tcp&headerType=none&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

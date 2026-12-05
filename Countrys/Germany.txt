@@ -21,3 +21,4 @@ vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.c
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?sni=voucherportal.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?&security=tls&fp=chrome&sni=xray-c02-3pkt1e.cranl.net&type=ws&headerType=none&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.181.34.29:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?&type=ws&headerType=none&host=gery.dimoby.ir&path=%2FWEbSOCKLET#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

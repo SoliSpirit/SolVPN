@@ -154,3 +154,4 @@ vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&t
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#🇮🇹 Join+Telegram:@SolVPN 🇮🇹
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@89.127.3.124:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=tcp&packetEncoding=xudp&sni=3dbd67t.pl11.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=9f1abc4b96082001&pbk=wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc&encryption=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

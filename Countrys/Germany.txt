@@ -20,3 +20,4 @@ ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#🇩🇪 Join+Tel
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?type=ws&host=ov-germany1.09vpn.com&path=/vless/#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@89.127.3.124:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=tcp&packetEncoding=xudp&sni=3dbd67t.pl11.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=9f1abc4b96082001&pbk=wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc&encryption=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0=@107.151.141.97:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

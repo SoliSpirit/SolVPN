@@ -36,3 +36,4 @@ vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?&security=reality&
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@164.92.228.56:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-pjmtc3.pages.dev&type=ws&headerType=none&host=senflarelink-node-pjmtc3.pages.dev&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://fozIZtH5Plx3_baKO2REFvHq@starlink-in1.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#🇮🇹 Join+Telegram:@SolVPN 🇮🇹
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
+ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

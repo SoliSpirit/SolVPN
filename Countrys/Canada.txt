@@ -8,6 +8,6 @@ vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?sni=www.gov.se&type
 vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?security=reality&type=tcp&packetEncoding=xudp&sni=www.google.com&fp=firefox&sid=d9706edfd06bbdd1&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&encryption=none#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.115.244:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-l6kpt0.pages.dev&type=ws&headerType=none&host=senflarelink-node-l6kpt0.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.115.244:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-l6kpt0.pages.dev&type=ws&headerType=none&host=senflarelink-node-l6kpt0.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

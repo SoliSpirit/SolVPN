@@ -5,3 +5,4 @@ trojan://5GLNLmNZFM@159.194.246.98:2083?allowInsecure=0&sni=159.194.246.98#🇫�
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?allowInsecure=0&sni=5.222.50.86&alpn=http/1.1&type=ws&path=/connect/c793b4d749868ce5ebc23da06570f20e#🇫🇮 Join+Telegram:@SolVPN 🇫🇮

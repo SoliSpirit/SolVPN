@@ -2,6 +2,7 @@ vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@162.159.129.239:443?sni=senflarelin
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?sni=www.gov.se&type=ws&host=sdf23g-billowing-moon-348e.mzm468gc.workers.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://a4a951b9-901d-4db8-8a7d-6df82c4b5c23@172.67.79.160:2087?encryption=none&security=tls&sni=cvhpyn.pages.dev&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=cvhpyn.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://b2f2f9f2-1864-48ea-839b-22815faff1f1@188.114.97.6:443?sni=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&alpn=http/1.1&type=ws&host=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&path=/9BozNyvQ8VdRvsYX?ed=2560fp=unsafe&security=tls#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.66.129.65:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fdocuments%2Fsort%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
@@ -10,4 +11,3 @@ vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.17.149.242:2053?&security=tls&f
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.57.221:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.115.244:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-l6kpt0.pages.dev&type=ws&headerType=none&host=senflarelink-node-l6kpt0.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
-vless://b2f2f9f2-1864-48ea-839b-22815faff1f1@188.114.97.6:443?sni=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&alpn=http/1.1&type=ws&host=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&path=/9BozNyvQ8VdRvsYX?ed=2560fp=unsafe&security=tls#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

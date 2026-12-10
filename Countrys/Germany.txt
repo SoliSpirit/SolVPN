@@ -4,7 +4,6 @@ vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?&security=tls&f
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.237.186.144:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?sni=kuruish.org&fp=chrome&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?sni=185.125.50.21&flow=xtls-rprx-vision&fp=firefox&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

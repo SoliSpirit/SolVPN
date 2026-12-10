@@ -154,3 +154,4 @@ vmess://eyJhZGQiOiIwOjA6MDowOjA6ZmZmZjo4ZDBiOjk1NjEiLCJhaWQiOjAsImFscG4iOiIiLCJm
 vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.41.157:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fnovels%2Fstars%2Fstar%2Fproxyip%3DProxyIP.US.CMLiussss.net#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#🇮🇹 Join+Telegram:@SolVPN 🇮🇹
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?sni=vps3.nemnogogo.com&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

@@ -1,4 +1,6 @@
-# 🌐 SolVPN
+# 🌐 SolVPN — VPN yapılandırmaları & Telegram MTProto
+
+Tüm yapılandırmalar: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, SOCKS4, SOCKS5 — Protokoller / Ülkeler.
 
 ## 📡 VPN yapılandırmaları
 

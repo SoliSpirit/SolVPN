@@ -1,4 +1,6 @@
-# 🌐 SolVPN
+# 🌐 SolVPN — VPN configs & Telegram MTProto
+
+Free V2Ray subscriptions, VLESS, VMess, Trojan and Shadowsocks configs, Telegram MTProto proxies, and HTTP/SOCKS proxy lists by country and protocol.
 
 ## 📡 VPN configs
 

@@ -1,4 +1,6 @@
-# 🌐 SolVPN
+# 🌐 SolVPN — Configurations VPN & Telegram MTProto
+
+Toutes les configurations: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, SOCKS4, SOCKS5 — Protocoles / Pays.
 
 ## 📡 Configurations VPN
 

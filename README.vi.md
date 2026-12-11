@@ -1,4 +1,6 @@
-# 🌐 SolVPN
+# 🌐 SolVPN — Cấu hình VPN & Telegram MTProto
+
+Tất cả cấu hình: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, SOCKS4, SOCKS5 — Giao thức / Quốc gia.
 
 ## 📡 Cấu hình VPN
 

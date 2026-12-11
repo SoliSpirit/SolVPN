@@ -1,4 +1,6 @@
-# 🌐 SolVPN
+# 🌐 SolVPN — کانفیگ‌های VPN & Telegram MTProto
+
+سابسکرایب رایگان V2Ray، کانفیگ‌های VLESS، VMess، Trojan و Shadowsocks، پروکسی تلگرام MTProto و فهرست HTTP و SOCKS به تفکیک کشور و پروتکل.
 
 ## 📡 کانفیگ‌های VPN
 

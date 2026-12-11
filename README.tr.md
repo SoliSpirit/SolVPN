@@ -1,86 +1,30 @@
-# 🌐 SolVPN — Ücretsiz V2Ray yapılandırmaları
+# 🌐 SolVPN
 
-🔥 Hızlı, kararlı ve güvenli bağlantılar
+## 📡 VPN yapılandırmaları
 
----
+- [Tüm yapılandırmalar](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
+- [Abonelikler](Subscribes/)
+- [Protokoller](Protocols/)
+- [Ülkeler](Countrys/)
 
-## 📡 Abonelik bağlantıları
+## ✈️ MTProto — Telegram proxyleri
 
-```text
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub1.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub2.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub3.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub4.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub5.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub6.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub9.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt
-```
+- [Tüm proxyler](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/MTProto/all_proxies.txt)
+- [Kaynak tarafından doğrulanan liste](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/MTProto/verified.txt)
 
----
+## 🌍 ProxyList
 
-## ⚙️ Protokoller
+| Protokoller | Doğrudan liste | Ülkeler |
+|---|---|---|
+| HTTP | [Doğrudan liste](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Protocols/http.txt) | [Ülkeler](ProxyList/Countries/http/) |
+| HTTPS | [Doğrudan liste](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Protocols/https.txt) | [Ülkeler](ProxyList/Countries/https/) |
+| SOCKS4 | [Doğrudan liste](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Protocols/socks4.txt) | [Ülkeler](ProxyList/Countries/socks4/) |
+| SOCKS5 | [Doğrudan liste](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/ProxyList/Protocols/socks5.txt) | [Ülkeler](ProxyList/Countries/socks5/) |
 
-- VLESS: https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/vless.txt
-- VMESS: https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/vmess.txt
-- Shadowsocks: https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt
-- Trojan: https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/trojan.txt
+Kaynaklar herkese açıktır; kullanılabilirlik garanti edilmez.
 
----
-
-## 🌍 Ülkelere göre yapılandırmalar
-
-🔗 https://github.com/SoliSpirit/SolVPN/tree/main/Countrys
-
----
-
-## ✨ Özellikler
-
-- ✔️ Ücretli hizmetlerdekine benzer özellikler sunan ücretsiz yapılandırmalar
-- ✔️ Birden çok protokol desteği: VLESS, VMess, Shadowsocks ve Trojan
-- ✔️ Yüksek hız için optimize edilmiş sunucular
-- ✔️ Düzenli olarak güncellenen listeler
-- ✔️ V2Box, v2rayNG ve Shadowrocket ile kolay içe aktarma
-- ✔️ Tek dokunuşla abonelik ekleme
-
----
-
-## 🚀 Nasıl kullanılır?
-
-1. V2Ray uyumlu istemcinizi açın. V2Box kullanmanızı öneririz.
-2. Abonelikler bölümüne gidin.
-3. Yukarıdaki abonelik bağlantılarından birini kopyalayıp bu bölüme yapıştırın.
-4. Sunucu listesini almak için Güncelle veya Yenile seçeneğine dokunun.
-5. Bir sunucu seçip bağlanın.
-
----
-
-## ❓ Sık sorulan sorular
-
-**Bu yapılandırmalar ücretsiz mi?**
-
-Evet, listedeki tüm yapılandırmalar ücretsizdir.
-
-**Abonelikler hangi uygulamalarla çalışır?**
-
-V2Box, v2rayNG ve Shadowrocket ile kullanabilirsiniz.
-
-**Bazı sunucular neden yavaş?**
-
-Bağlantı hızı sunucunun konumuna ve üzerindeki yüke bağlıdır.
-
----
-
-## ⚠️ Kullanım notları
-
-- Yapılandırmalar herkese açık kaynaklardan derlenir.
-- Bağlantı kalitesi sunucudan sunucuya değişebilir.
-- Hizmetleri sorumlu bir şekilde kullanın.
-
----
+[Telegram kanalı](https://t.me/SolVPN) · [Bot](https://t.me/SolVPNDotBot)
 
 ## 🌐 Diller
 
-[English](README.md) | [فارسی](README.fa.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [中文](README.zh.md) | Türkçe | [हिन्दी](README.hi.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Italiano](README.it.md) | [Português](README.pt.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Bahasa Indonesia](README.id.md) | [Tiếng Việt](README.vi.md) | [Polski](README.pl.md) | [Українська](README.uk.md)
+[English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [中文](README.zh.md)

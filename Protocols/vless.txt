@@ -5,6 +5,7 @@ vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.c
 vless://7335723e-8a3e-450e-a192-8c6164c10b97@187.55.160.179:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#🇫🇮 Join+Telegram:@SolVPN 🇫🇮
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=dgmhuqm87ko3p.cloudfront.net&type=ws&headerType=none&host=dgmhuqm87ko3p.cloudfront.net&path=%2F#🇳🇴 Join+Telegram:@SolVPN 🇳🇴
+vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?&security=tls&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&path=%2F#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#🇻🇳 Join+Telegram:@SolVPN 🇻🇳

@@ -3,5 +3,5 @@ ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Join+Teleg
 ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=d3o03cukaajh88.cloudfront.net&type=ws&headerType=none&host=d3o03cukaajh88.cloudfront.net&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27300?allowInsecure=1&sni=www.biliimg.com#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

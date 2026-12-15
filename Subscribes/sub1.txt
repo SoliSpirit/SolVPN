@@ -42,3 +42,6 @@ trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000/?type=tcp&securi
 vless://5689463c-4137-4bab-9831-cb33b06aba3e@5.83.134.143:884?encryption=mlkem768x25519plus.native.0rtt.KP91TJ39Lnzii0K-pMi-7yfo7K8zWoZIXqUEZy-xuSA&host=tgju.org&headerType=http&flow=xtls-rprx-vision#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.102.195:22222?encryption=none&security=none&type=tcp#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://fca47286-1d33-483b-ae0f-caba906c157b@panel.jorvexo.ir:1152?security=reality&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&sni=in.tradingview.com&sid=ead6bdba606219a2#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#🇨🇿 Join+Telegram:@SolVPN 🇨🇿
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fput&host=ds6fb3q8fg3nh.cloudfront.net&packetEncoding=xudp#🇹🇭 Join+Telegram:@SolVPN 🇹🇭
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=chrome&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

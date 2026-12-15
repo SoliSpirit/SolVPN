@@ -8,3 +8,4 @@ ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Join+Tele
 ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.35:443?&security=tls&fp=chrome&sni=senflarelink-node-p6rbgp.pages.dev&type=ws&headerType=none&host=senflarelink-node-p6rbgp.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@cdns.doon.eu.org:443?&security=tls&fp=chrome&sni=senflarelink-node-pytprb.pages.dev&type=ws&headerType=none&host=senflarelink-node-pytprb.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

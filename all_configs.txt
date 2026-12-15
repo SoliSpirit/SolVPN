@@ -186,3 +186,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#🇮🇳 Join+Telegram:@SolVPN 🇮🇳
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#🇮🇹 Join+Telegram:@SolVPN 🇮🇹
 vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&sid=6bdc8320&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q#🇮🇳 Join+Telegram:@SolVPN 🇮🇳
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.35:443?&security=tls&fp=chrome&sni=senflarelink-node-p6rbgp.pages.dev&type=ws&headerType=none&host=senflarelink-node-p6rbgp.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

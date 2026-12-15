@@ -1,1 +1,1 @@
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?security=tls&type=ws&path=%2Fvless%2F&packetEncoding=xudp&sni=3h-kazakhstan1.09vpn.com&fp=chrome#🇰🇿 Join+Telegram:@SolVPN 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.234:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=firefox#🇰🇿 Join+Telegram:@SolVPN 🇰🇿

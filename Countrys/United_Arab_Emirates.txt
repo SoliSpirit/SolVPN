@@ -1,1 +1,2 @@
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 Join+Telegram:@SolVPN 🇦🇪
+vless://93f27e63-adb4-467f-8586-a8df48c28324@140.225.209.182:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&fp=firefox&type=ws&sni=speedtestmark.com#🇦🇪 Join+Telegram:@SolVPN 🇦🇪

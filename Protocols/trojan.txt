@@ -7,3 +7,4 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allo
 trojan://90872b72-de10-4bd8-8a24-d7e69ed4c073@f01.fzvip1.com:27120?allowInsecure=1&sni=www.biliimg.com#🇨🇳 Join+Telegram:@SolVPN 🇨🇳
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://90872b72-de10-4bd8-8a24-d7e69ed4c073@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
+trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1&fp=chrome#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

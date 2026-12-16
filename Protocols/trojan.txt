@@ -3,7 +3,7 @@ trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://90872b72-de10-4bd8-8a24-d7e69ed4c073@f01.fzvip1.com:27120?allowInsecure=1&sni=www.biliimg.com#🇨🇳 Join+Telegram:@SolVPN 🇨🇳
+trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1&fp=chrome#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#🇵🇭 Join+Telegram:@SolVPN 🇵🇭
 trojan://da2ba9e8-dccd-44a5-ac80-dacbe128609c@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#🇮🇩 Join+Telegram:@SolVPN 🇮🇩
 trojan://90872b72-de10-4bd8-8a24-d7e69ed4c073@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
-trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1&fp=chrome#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

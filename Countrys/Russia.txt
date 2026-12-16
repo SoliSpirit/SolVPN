@@ -1,1 +1,2 @@
-vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&headerType=none#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?security=reality&encryption=none&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&headerType=none&type=tcp&sni=90ac46t.msk1.safetunn.shop&sid=ec25ece1e3a2ca63#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+vless://6e379850-b54d-4118-81bd-c58555a0fa11@femboy.click:60026?security=reality&pbk=GJL1_YiVaseLs4jiLg-C7eXw8R6V2ZR92Sp8ZtzcgnU&fp=ios&flow=xtls-rprx-vision&sni=femboy.click&sid=5e4639323a989a51#🇷🇺 Join+Telegram:@SolVPN 🇷🇺

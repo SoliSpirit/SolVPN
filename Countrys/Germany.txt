@@ -18,3 +18,4 @@ vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvl
 vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?sni=graphregion.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://86a34033-54ba-43d7-9a8a-ca464b3c3d3e@85.202.207.194:443?flow=xtls-rprx-vision&fp=chrome&pbk=jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw&security=reality&sid=d15e50e9d81320bd&sni=www.google.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://fca47286-1d33-483b-ae0f-caba906c157b@panel.jorvexo.ir:1152?security=reality&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&sni=in.tradingview.com&sid=ead6bdba606219a2#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&security=&encryption=none&type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

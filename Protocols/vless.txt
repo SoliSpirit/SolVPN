@@ -52,5 +52,3 @@ vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-s
 vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 Join+Telegram:@SolVPN 🇦🇪
 vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?&security=reality&flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174&fp=firefox&sni=e9cc2et.se-p1.hopnode.icu&type=tcp&headerType=none&host=e9cc2et.se-p1.hopnode.icu&path=%2F#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
-vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvless%2F&amp;security=none&amp;encryption=none&amp;type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&amp;security=&amp;encryption=none&amp;type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

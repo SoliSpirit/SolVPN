@@ -30,3 +30,4 @@ vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvl
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
 vless://09826d05-8e94-42db-91e8-efb4f4e48a15@185.194.36.202:57457?flow=xtls-rprx-vision&fp=chrome&pbk=ynLuFpnv2wYRzjcwhEnyW_N0kuRKTDHYIKGdwSexy0E&security=reality&sid=d8&sni=www.amazonaws-china.com&spx=%2F4135505aa8da8fe&support-x25519mlkem768=true#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.117.43:2083?security=tls&sni=site.check-looks.space&fp=safari&type=ws&host=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
+trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

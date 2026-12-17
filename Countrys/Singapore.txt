@@ -4,3 +4,4 @@ vless://87f11bac-7d5a-408b-877b-5436bf9a1485@104.26.14.111:2096?sni=sayna-maraza
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#🇸🇬 Join+Telegram:@SolVPN 🇸🇬

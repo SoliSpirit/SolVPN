@@ -1,0 +1,1 @@
+vless://dcf8a2e0-29db-44cc-ac00-daeee330e8f1@uk.ratata.cc:443?type=grpc&serviceName=storage.gateway.Transfer&mode=gun&security=tls&sni=uk.ratata.cc&fp=firefox&alpn=h2#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

@@ -1,1 +1,2 @@
-vless://50414e45-4c5f-5a45-5553-872babc7e24d@154.194.12.251:443?path=%2Fstream%2FPANEL_ZEUS%2F872babc7e24d%2Floc-0&security=tls&host=1jzx8seluqcs.mahdiharchegani.workers.dev&type=ws&fp=unsafe&sni=1jzx8seluqcs.mahdiharchegani.workers.dev#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#🇸🇨 Join+Telegram:@SolVPN 🇸🇨

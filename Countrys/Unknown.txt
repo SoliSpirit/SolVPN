@@ -1,3 +1,5 @@
-vless://fceb3200-2516-47d2-8e28-d04ecde9427a@104.19.52.70:8443?path=%2Ffp%3Dchrome&security=tls&host=edge-fef90023.pages.dev&type=ws#🏳️ Join+Telegram:@SolVPN 🏳️
+vless://696811aa-dd70-00ff-83e8-fd1215cc62c0@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#🏳️ Join+Telegram:@SolVPN 🏳️
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?path=/?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560&security=tls&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:2083?path=%2Fcomics%2Fads%2Fthread&security=tls&host=vp25.1145678.xyz&fp=chrome&type=ws&sni=vp25.1145678.xyz#🏳️ Join+Telegram:@SolVPN 🏳️
+vless://fceb3200-2516-47d2-8e28-d04ecde9427a@104.19.52.70:8443?path=%2Ffp%3Dchrome&security=tls&host=edge-fef90023.pages.dev&type=ws#🏳️ Join+Telegram:@SolVPN 🏳️

@@ -4,7 +4,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.88.88:52014?encryption=none
 vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilx1ZDgzY1x1ZGRmOFx1ZDgzY1x1ZGRlYSBKb2luK1RlbGVncmFtOkBTb2xWUE4gXHVkODNjXHVkZGY4XHVkODNjXHVkZGVhIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
+vless://5eb8511d-5dd2-4a1d-9657-8ee150da6607@flint27.manidex.com:443?hiddify=1&fp=chrome&sni=google.com&security=reality&pbk=WreHp6wmUl1mihKBQlf0hT0cSe9byZYj7FfoEqPrXiA&sid=b38a28&type=grpc&serviceName=PR51bicuKiLZxHjmpooQUGfP&mode=multigun&authority=google.com#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.27:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
-vless://5eb8511d-5dd2-4a1d-9657-8ee150da6607@flint27.manidex.com:443?hiddify=1&fp=chrome&sni=google.com&security=reality&pbk=WreHp6wmUl1mihKBQlf0hT0cSe9byZYj7FfoEqPrXiA&sid=b38a28&type=grpc&serviceName=PR51bicuKiLZxHjmpooQUGfP&mode=multigun&authority=google.com#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪

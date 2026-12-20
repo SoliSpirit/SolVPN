@@ -1,1 +1,1 @@
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&alpn=http/1.1&type=grpc#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#🇸🇨 Join+Telegram:@SolVPN 🇸🇨

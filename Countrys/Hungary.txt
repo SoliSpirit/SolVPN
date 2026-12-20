@@ -1,2 +1,1 @@
-vless://c18b978e-1c4e-415c-8bea-07942b563a64@38.180.109.174:443?allowInsecure=1&sni=shuma.ccwu.cc&type=ws&host=shuma.ccwu.cc&path=/fp=chrome&security=tls#🇭🇺 Join+Telegram:@SolVPN 🇭🇺
-vless://83afd88f-200f-4d89-bfc7-66eff160c1d8@180.149.37.38:8443?&security=tls&fp=chrome&sni=josni.hoyes.cloudns.ch&type=ws&headerType=none&host=josni.hoyes.cloudns.ch&path=%2Fsg-melbi%2F#🇭🇺 Join+Telegram:@SolVPN 🇭🇺
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇭🇺 Join+Telegram:@SolVPN 🇭🇺

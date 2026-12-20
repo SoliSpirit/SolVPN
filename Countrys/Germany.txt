@@ -30,8 +30,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.178:52014?&security=real
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.171:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.45:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.135:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-vless://9d2a0f2e-f021-47da-b5ed-f64ad241c06f@ger5-web.onlineblog.ir:40018?encryption=mlkem768x25519plus.native.0rtt.fY8z33cAh9Nb0X4JZQ0IK19FkjA-F_z2NeJNUGWAwBs&headerType=http&host=api.tgju.org#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206eW5vWlMwczk2L3U2U0Erb0xtNEY2bXVKem93WkV6bzIrOHkxRFlydndnMD06T3RpQysweEhMOUVXL292TXNwaWRCRHg3UzlEbFJDbXRKdFRneVZ1VUFZbz0@freeconf.topazatlas.info:2030#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.72:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.36:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.180:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
@@ -52,3 +50,5 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.27:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QFNvbFZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNTEuMjQyLjMxLjE5NyIsInBvcnQiOjEyNzAsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNuaSI6InhtZmhscHkuY29tIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.144:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://9d2a0f2e-f021-47da-b5ed-f64ad241c06f@ger5-web.onlineblog.ir:40018?encryption=mlkem768x25519plus.native.0rtt.fY8z33cAh9Nb0X4JZQ0IK19FkjA-F_z2NeJNUGWAwBs&headerType=http&host=api.tgju.org#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206eW5vWlMwczk2L3U2U0Erb0xtNEY2bXVKem93WkV6bzIrOHkxRFlydndnMD06T3RpQysweEhMOUVXL292TXNwaWRCRHg3UzlEbFJDbXRKdFRneVZ1VUFZbz0@freeconf.topazatlas.info:2030#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

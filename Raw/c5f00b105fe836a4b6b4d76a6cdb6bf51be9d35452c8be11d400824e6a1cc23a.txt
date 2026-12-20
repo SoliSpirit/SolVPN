@@ -1,1 +1,0 @@
-vless://52d94c41-f34c-4a17-8f73-d2765433cac5@static.134.109.167.89.clients.your-server.de:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=static.232.89.222.5.clients.your-server.de&type=tcp#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

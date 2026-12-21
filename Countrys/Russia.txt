@@ -1,1 +1,1 @@
-vless://59069caf-4a9e-40af-8c1b-38a3ebc1199d@147.45.221.88:443?security=tls&sni=nd2.efv.me&alpn=h2&fp=qq&type=grpc&serviceName=media.60d44c201fc77d48.SessionGateway#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@alderport.top:443?security=reality&encryption=none&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=alderport.top&sid=a8#🇷🇺 Join+Telegram:@SolVPN 🇷🇺

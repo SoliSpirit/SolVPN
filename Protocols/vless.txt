@@ -45,3 +45,4 @@ vless://05ed7bd3-7331-4b77-93c3-2d32eb521a8a@ir.tun.t.godnet20.ir:2087?security=
 vless://aa835723-fd33-427d-9d44-50b12a17bfb1@p1real4.greewebservices.ir:1260?encryption=none&security=reality&sni=play.googleapis.com&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&sid=9b60d3&type=tcp&headerType=none#🇧🇬 Join+Telegram:@SolVPN 🇧🇬
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.172.234:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vless://92a188aa-2e86-4557-bd30-b2079a70f824@wdefrer.iddns.ir:2087?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=wdefrer.iddns.ir#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&encryption=none#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

@@ -51,3 +51,4 @@ vless://93c9d2a7-b277-15b7-f7b5-2f7bd4671fba@toolymusic.pcsfolder.ir:54801?secur
 vless://6cbd7e11-eec5-4537-9902-11b998b43c9b@193.36.73.118:14948?security=reality&encryption=none&pbk=XzeTeIg3v3iFD9SfakegoMSeMF0PJ7XtOktxhRC6egA&headerType=none&fp=chrome&spx=%2F97c28d199ffc339&type=tcp&sni=old.www.cloudflare.com&sid=852821ef8b#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://5ccdd217-64b3-4db0-a469-670d591b5318@91.107.158.146:35619?security=reality&encryption=none&pbk=RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng&headerType=none&fp=chrome&spx=%2F5ad49032d6d765b&type=tcp&sni=play.google.com&sid=1b#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.131.225:22222?encryption=none&security=none&type=tcp#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 Join+Telegram:@SolVPN 🇦🇪

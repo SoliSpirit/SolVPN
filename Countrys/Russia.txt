@@ -1,1 +1,1 @@
-vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@alderport.top:443?security=reality&encryption=none&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=alderport.top&sid=a8#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+trojan://ec372a36-5e22-4901-84dc-a1b1f68bcb20@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇷🇺 Join+Telegram:@SolVPN 🇷🇺

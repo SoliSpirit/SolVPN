@@ -10,11 +10,11 @@ trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure
 trojan://64b75894-2dce-489d-8ccf-bf32eb5c1225@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇪🇸 Join+Telegram:@SolVPN 🇪🇸
 trojan://ec372a36-5e22-4901-84dc-a1b1f68bcb20@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
-trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇭🇰 Join+Telegram:@SolVPN 🇭🇰
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=w6ztt3rt1uzl.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
+trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇭🇰 Join+Telegram:@SolVPN 🇭🇰

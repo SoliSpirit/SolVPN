@@ -14,7 +14,8 @@ trojan://9f179b1c-efeb-4b25-8a60-c8f7d777c8f6@152.175.12.244:55619?allowInsecure
 trojan://e2f2d48f-de70-4854-a877-61accde2ede8@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇿🇦 Join+Telegram:@SolVPN 🇿🇦
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@SolVPN 🇲🇾
-trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇭🇰 Join+Telegram:@SolVPN 🇭🇰
+trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇦🇺 Join+Telegram:@SolVPN 🇦🇺
 trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#🇦🇺 Join+Telegram:@SolVPN 🇦🇺
 trojan://mitivpn@167.82.64.46:443?sni=firefox.com&type=ws&path=/%3FDailyConfigs--DailyConfigs--DailyConfigs%3Fed%3D2048&host=firefox.com#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
-trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇦🇺 Join+Telegram:@SolVPN 🇦🇺
+trojan://8593e577-fcb1-482d-8f36-33ce460f6ed9@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇭🇰 Join+Telegram:@SolVPN 🇭🇰
+trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇭🇰 Join+Telegram:@SolVPN 🇭🇰

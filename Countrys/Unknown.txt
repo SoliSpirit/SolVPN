@@ -1,1 +1,1 @@
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🏳️ Join+Telegram:@SolVPN 🏳️
+vless://9d2c53e5-56dd-41e0-8abb-7e6bd64d2d37@dlfrgh1.asssgaryanshop.ir:2053?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=dlfrgh1.asssgaryanshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=dlfrgh1.asssgaryanshop.ir#🏳️ Join+Telegram:@SolVPN 🏳️

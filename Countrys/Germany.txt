@@ -17,8 +17,6 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?secu
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6T3gwSGRBcTE5VGZaLzFoUW5jbEZTVGdkaHR4OTZ5bXdlWlJseDA4UHZWRT0@108.129.85.38:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?sni=kuruish.org&fp=chrome&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.135:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-de5081.shopingggg.ir:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://92a188aa-2e86-4557-bd30-b2079a70f824@94.103.168.210:2087?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3F--GHOFLSHCAN--GHOFLSHCAN--GHOFLSHCAN--GHOFLSHCAN--&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=yutrtgb.localip.ir#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.141.110:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MigMigVPNSHOP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
@@ -36,3 +34,5 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.141.103:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://501dd094-eb7e-4c52-9457-04333cc04744@host.taghvimtime.ir:8443?type=xhttp&encryption=none&path=%2FMeh%3Fdi%3D443&host=host.taghvimtime.ir&mode=auto&extra=%7B%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&security=tls&fp=chrome&alpn=h2&sni=host.taghvimtime.ir#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://92a188aa-2e86-4557-bd30-b2079a70f824@leviko-de0720.shopingggg.ir:2087?&security=tls&fp=chrome&sni=wdefrer.iddns.ir&type=tcp&headerType=none&host=leviko-de0720.shopingggg.ir&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.135:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

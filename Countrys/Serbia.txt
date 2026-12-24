@@ -1,1 +1,1 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇷🇸 Join+Telegram:@SolVPN 🇷🇸
+vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?flow=xtls-rprx-vision&security=reality&sni=rs01.importmsk.org&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI#🇷🇸 Join+Telegram:@SolVPN 🇷🇸

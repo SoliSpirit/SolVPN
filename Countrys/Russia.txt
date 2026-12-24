@@ -1,1 +1,2 @@
 trojan://ec372a36-5e22-4901-84dc-a1b1f68bcb20@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?security=reality&encryption=none&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=park-notes.online&sid=468c24cd9125cb78#🇷🇺 Join+Telegram:@SolVPN 🇷🇺

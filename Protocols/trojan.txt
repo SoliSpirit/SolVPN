@@ -11,4 +11,4 @@ trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegr
 trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇦🇺 Join+Telegram:@SolVPN 🇦🇺
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.246.147:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-irfn69.pages.dev&type=ws&headerType=none&host=senflarelink-node-irfn69.pages.dev&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

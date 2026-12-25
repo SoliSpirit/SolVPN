@@ -1,3 +1,4 @@
 vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25012?sni=daa92e0e9a3f276b529e6a07.excloud.fun&alpn=h2&type=grpc&serviceName=grpc&fp=chrome&security=tls#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
+vless://48802392-206f-44de-85e8-2f5fc88711f7@195.133.80.217:4443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=pl1.alif-proxy.ru&fp=chrome&pbk=4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8&sid=112b9fe2d0fd5089&type=tcp&headerType=none#🇵🇱 Join+Telegram:@SolVPN 🇵🇱

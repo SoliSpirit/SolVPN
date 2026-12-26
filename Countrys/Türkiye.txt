@@ -1,1 +1,2 @@
 vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?sni=prsv.space.done.s-keno.ru&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#🇹🇷 Join+Telegram:@SolVPN 🇹🇷
+vless://45e66283-51ea-4184-8104-bef27b73b989@164.5.225.111:443?&security=reality&flow=xtls-rprx-vision&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&fp=firefox&packet-encoding=xudp&sni=6eceedt.tr2.safetunn.shop&type=tcp&headerType=none&host=6eceedt.tr2.safetunn.shop&path=%2F#🇹🇷 Join+Telegram:@SolVPN 🇹🇷

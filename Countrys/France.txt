@@ -12,4 +12,3 @@ vless://e6df2095-a73c-4043-8693-8d5a03686870@188.114.97.6:443?path=%2F&security=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.36:19999#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&sni=passport.yandex.ru&type=tcp&flow=xtls-rprx-vision&fp=chrome&alpn=h3&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.87:19999#🇫🇷 Join+Telegram:@SolVPN 🇫🇷

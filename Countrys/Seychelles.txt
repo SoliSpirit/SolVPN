@@ -1,1 +1,2 @@
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?security=tls&sni=bc28780a.ferrin.uk&alpn=h2&fp=chrome&type=xhttp&path=/&mode=auto#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#🇸🇨 Join+Telegram:@SolVPN 🇸🇨

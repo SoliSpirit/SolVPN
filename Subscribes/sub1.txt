@@ -21,3 +21,12 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGYzXHVkODNjXHVkZGYxIEpvaW4rVGVsZWdyYW06
 vless://9744a73b-359d-4524-818d-0935f015692c@213.35.126.38:443?&type=ws&headerType=none&host=213.35.126.38&path=%2F#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.170.82:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.31.20:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?security=reality&encryption=none&pbk=DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=3c4041d3#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
+vless://5c03c190-b7e7-40ee-bdff-df71a1be8e29@217.142.185.237:2053?&type=ws&headerType=none&host=217.142.185.237&path=%2F#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://00f9eb23-97a7-45c2-84f5-2e977eb61a51@168.110.215.172:8443?&type=ws&headerType=none&host=168.110.215.172&path=%2F#🇮🇩 Join+Telegram:@SolVPN 🇮🇩
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#🇷🇺 Join+Telegram:@SolVPN 🇷🇺
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowdE9Vbm1sX0gzbEh0Q0M0RFV0NkZRSXQ0VjNhVTQ1Mg==@trtn.fusetea.ir:4050#🇹🇷 Join+Telegram:@SolVPN 🇹🇷
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJcU5GcWtmcFY0ZmpqS3RzTENJR3pGR0lOYWVVT0tyYg==@mojigr.fusetea.ir:1202#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.212.134:19999#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?security=tls&sni=bc28780a.ferrin.uk&alpn=h2&fp=chrome&type=xhttp&path=/&mode=auto#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+vless://7f116341-0109-4266-875b-828176e74040@109.176.202.7:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=id-nl-01.mintrocket.org&fp=chrome&pbk=XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q&sid=fee1f986a72444db&type=tcp&headerType=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

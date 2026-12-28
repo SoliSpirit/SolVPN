@@ -34,6 +34,7 @@ vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.214.132:443?&security=tls&fp
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#🇻🇳 Join+Telegram:@SolVPN 🇻🇳
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&security=&encryption=none&type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://9744a73b-359d-4524-818d-0935f015692c@213.35.126.38:443?type=ws&host=213.35.126.38&path=/#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://f1e1ac72-7611-4438-acd3-e33454773620@179.253.95.172:2053?security=tls&sni=streamlive.portal-guard.com&fp=firefox&type=xhttp&path=/assets/stream-7e92c4/&host=streamlive.portal-guard.com&mode=auto&packetEncoding=xudp&encryption=none#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://fbbdf872-2537-4cb3-bcf8-0b754789a7c2@179.253.95.160:2053?security=tls&sni=streamlive.portal-guard.com&fp=firefox&type=xhttp&path=/assets/stream-7e92c4/&host=streamlive.portal-guard.com&mode=auto&packetEncoding=xudp&encryption=none#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

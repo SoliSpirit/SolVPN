@@ -35,6 +35,8 @@ vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#🇻🇳 Join+
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&security=&encryption=none&type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇳🇴 Join+Telegram:@SolVPN 🇳🇴
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
+vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?sni=m.zoom.us&alpn=h2&fp=chrome&security=tls#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
@@ -47,8 +49,5 @@ vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?mode=pac
 vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#🇨🇿 Join+Telegram:@SolVPN 🇨🇿
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@132.243.74.237:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=hyspera.embercascade.org#🇪🇪 Join+Telegram:@SolVPN 🇪🇪
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.54.216:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
-vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?sni=m.zoom.us&alpn=h2&fp=chrome&security=tls#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6eceedt.tr2.safetunn.shop&fp=chrome&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&type=tcp&headerType=none&host=%2F%3FTelegram#🇹🇷 Join+Telegram:@SolVPN 🇹🇷
 vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
-vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&amp;encryption=none&amp;pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=kz.pink-service.ru&amp;sid=86b80f1e713a33ad#🇰🇿 Join+Telegram:@SolVPN 🇰🇿
-vless://9744a73b-359d-4524-818d-0935f015692c@213.35.126.38:443?type=ws&host=213.35.126.38&path=/#🇸🇬 Join+Telegram:@SolVPN 🇸🇬

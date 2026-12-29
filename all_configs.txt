@@ -332,3 +332,4 @@ vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.54.216:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGYzIEpvaW4rVGVsZWdyYW06QFNvbFZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZjMiLCJhZGQiOiI0Ny44Ni4xOTguNzUiLCJwb3J0IjoiODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiZjBkMzk4N2YtODRmNS00MTdkLTk1YWQtMmEyZjNkZjJhMDBjIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9zcG4uaHRtbCIsImhvc3QiOiJyZWFsbmFtZS5jaGluYXRlbGVjb21oay5jb20iLCJ0bHMiOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
 vless://61d839a8-2bc8-4739-a737-585d8fa38350@138.2.102.168:45119?&packet-encoding=xudp&type=ws&headerType=none&host=138.2.102.168&path=%2F#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://53f28446-c866-4e3a-ba8e-be9e888d90a8@129.146.20.52:52709?&type=ws&headerType=none&host=129.146.20.52&path=%2F#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

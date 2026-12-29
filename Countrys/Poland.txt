@@ -1,4 +1,3 @@
 vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=safari&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=%2Fapi%2Fv2%2Fstream%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#🇵🇱 Join+Telegram:@SolVPN 🇵🇱

@@ -44,3 +44,4 @@ vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvl
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.143.172:22222?encryption=none&security=none&type=tcp#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.97:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇨🇭 Join+Telegram:@SolVPN 🇨🇭

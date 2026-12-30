@@ -5,3 +5,4 @@ trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&s
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.106:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.72:19999#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://d812bb31-0b21-4fb8-8c61-4034f6f42a74@104.17.74.134:443?sni=s2.subs.ccwu.cc&type=ws&host=s2.subs.ccwu.cc&path=/?ed=2048fp=chrome&security=tls#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

@@ -27,3 +27,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#🇪🇸 Join+Telegram:@SolVPN 🇪🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.72:19999#🇪🇸 Join+Telegram:@SolVPN 🇪🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.54:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://VnexVpn@s.vnexjet.ir:9443?sni=s.vnexjet.ir&fp=chrome&security=tls#🇫🇮 Join+Telegram:@SolVPN 🇫🇮
+vless://d812bb31-0b21-4fb8-8c61-4034f6f42a74@104.17.74.134:443?sni=s2.subs.ccwu.cc&type=ws&host=s2.subs.ccwu.cc&path=/?ed=2048fp=chrome&security=tls#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=firefox&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

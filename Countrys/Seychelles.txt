@@ -1,1 +1,1 @@
-vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?mode=stream-one&path=%2Fuk&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=a7eb55b9.ferrin.uk#🇸🇨 Join+Telegram:@SolVPN 🇸🇨
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#🇸🇨 Join+Telegram:@SolVPN 🇸🇨

@@ -1,3 +1,5 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
-vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=%2Fapi%2Fv2%2Fstream%3F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
+vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.84:6748?security=reality&encryption=none&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=culpavd.net&sid=8c01e365#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
+vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=/api/v2/stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#🇵🇱 Join+Telegram:@SolVPN 🇵🇱

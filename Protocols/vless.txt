@@ -52,6 +52,7 @@ vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?security=reality
 vless://61bbdd12-1ae7-42ad-9d76-b243c31e8516@45.135.235.1:443?&security=tls&fp=chrome&sni=permskiykray.click&type=ws&headerType=none&host=permskiykray.click&path=%2F#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&host=sc-thenetherlands1.09vpn.com&type=ws#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?sni=arubcheck2.footballfantasyforum.com&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇨🇿 Join+Telegram:@SolVPN 🇨🇿
+vless://d812bb31-0b21-4fb8-8c61-4034f6f42a74@104.17.74.134:443?sni=s2.subs.ccwu.cc&type=ws&host=s2.subs.ccwu.cc&path=/?ed=2048fp=chrome&security=tls#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.14.237:22222?encryption=none&security=none&type=tcp#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://cd3a01d1-a964-0003-b3bf-0ed17e3e1b43@ip-f2.bntabriz.ir:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2Fyalda&security=tls&alpn=h2&encryption=none&insecure=0&host=annabel.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=www.office.net#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://ec1ad754-4ac8-4ed2-af70-2994fa95b1ea@amer.4x0.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=amer.4x0.ir#🇳🇱 Join+Telegram:@SolVPN 🇳🇱

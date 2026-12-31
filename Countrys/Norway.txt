@@ -1,1 +1,1 @@
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇳🇴 Join+Telegram:@SolVPN 🇳🇴
+trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇳🇴 Join+Telegram:@SolVPN 🇳🇴

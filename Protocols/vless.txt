@@ -45,5 +45,6 @@ vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2089?security=
 vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a2.msemse.ru:443?security=reality&encryption=none&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usher.ttvnw.net&sid=db6c5ea1b87e1f59#🇵🇱 Join+Telegram:@SolVPN 🇵🇱
 vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#🇰🇿 Join+Telegram:@SolVPN 🇰🇿
 vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🇹🇭 Join+Telegram:@SolVPN 🇹🇭
-vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&sid=3694f3a8e358a29d&type=tcp&headerType=none#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&sid=3694f3a8e358a29d&type=tcp&headerType=none#🇸🇬 Join+Telegram:@SolVPN 🇸🇬

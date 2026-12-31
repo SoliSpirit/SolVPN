@@ -32,3 +32,4 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.7.16.86:52014?security=reality&
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.190.201:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.48:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.239.170:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#🇨🇦 Join+Telegram:@SolVPN 🇨🇦

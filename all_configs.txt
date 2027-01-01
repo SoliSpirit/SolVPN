@@ -296,3 +296,4 @@ vless://7e58699f-1d5d-4f6b-b181-cb74f0ad9509@172.64.152.23:443?path=%2F&security
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=KyKgXiDz0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=GrCxHxTj0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🇹🇭 Join+Telegram:@SolVPN 🇹🇭

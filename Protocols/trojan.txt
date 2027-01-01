@@ -8,4 +8,3 @@ trojan://9f179b1c-efeb-4b25-8a60-c8f7d777c8f6@152.175.12.244:55619?allowInsecure
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 trojan://humanity@www.multiplydose.com:443?path=%2Fassignment&security=tls&insecure=1&fp=chrome&type=ws&allowInsecure=1&sni=www.multiplydose.com#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 trojan://humanity@172.64.152.23:443?path=%2Fassignment&security=tls&host=www.calmlunch.com&type=ws&sni=www.calmlunch.com#🏳️ Join+Telegram:@SolVPN 🏳️
-trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?allowInsecure=0&sni=216-167-38-175.sslip.io#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

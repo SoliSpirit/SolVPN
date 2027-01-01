@@ -30,3 +30,4 @@ vless://06fa7a86-53cf-4539-a244-69e5584acab3@217.198.190.106:10289?mode=stream-u
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.2.144:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.135.225:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.63:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=94acb54627612d43&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&encryption=none#🇬🇷 Join+Telegram:@SolVPN 🇬🇷

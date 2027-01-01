@@ -8,6 +8,7 @@
 - [サブスクリプション](../Subscribes/)
 - [プロトコル](../Protocols/)
 - [国別](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Telegramプロキシ
 

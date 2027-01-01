@@ -8,6 +8,7 @@
 - [سابسکرایب‌ها](../Subscribes/)
 - [پروتکل‌ها](../Protocols/)
 - [کشورها](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — پروکسی‌های تلگرام
 

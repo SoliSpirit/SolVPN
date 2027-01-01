@@ -8,6 +8,7 @@
 - [구독](../Subscribes/)
 - [프로토콜](../Protocols/)
 - [국가](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — 텔레그램 프록시
 

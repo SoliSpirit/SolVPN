@@ -8,6 +8,7 @@
 - [الاشتراكات](../Subscribes/)
 - [البروتوكولات](../Protocols/)
 - [البلدان](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — بروكسيات تيليغرام
 

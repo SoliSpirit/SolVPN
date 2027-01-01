@@ -8,6 +8,7 @@ Semua konfigurasi: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, SOCKS4
 - [Langganan](../Subscribes/)
 - [Protokol](../Protocols/)
 - [Negara](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Proksi Telegram
 

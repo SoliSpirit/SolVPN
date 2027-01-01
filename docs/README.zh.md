@@ -8,6 +8,7 @@
 - [订阅](../Subscribes/)
 - [协议](../Protocols/)
 - [国家](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Telegram 代理
 

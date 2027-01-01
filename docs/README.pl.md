@@ -8,6 +8,7 @@ Wszystkie konfiguracje: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, S
 - [Subskrypcje](../Subscribes/)
 - [Protokoły](../Protocols/)
 - [Kraje](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Proxy Telegram
 

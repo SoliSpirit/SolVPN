@@ -8,6 +8,7 @@ Tất cả cấu hình: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, S
 - [Đăng ký](../Subscribes/)
 - [Giao thức](../Protocols/)
 - [Quốc gia](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Proxy Telegram
 

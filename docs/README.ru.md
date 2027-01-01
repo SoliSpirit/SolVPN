@@ -8,6 +8,7 @@
 - [Подписки](../Subscribes/)
 - [Протоколы](../Protocols/)
 - [Страны](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Прокси Telegram
 

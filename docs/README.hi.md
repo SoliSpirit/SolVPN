@@ -8,6 +8,7 @@
 - [सदस्यताएँ](../Subscribes/)
 - [प्रोटोकॉल](../Protocols/)
 - [देश](../Countries/)
+- [OpenVPN](https://github.com/SoliSpirit/SolVPN/tree/main/OpenVPN)
 
 ## ✈️ MTProto — Telegram प्रॉक्सी
 

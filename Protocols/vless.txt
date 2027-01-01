@@ -41,4 +41,6 @@ vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-17.kingmna.com:31017?securit
 vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-47.kingmna.com:31047?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=2c#🇮🇷 Join+Telegram:@SolVPN 🇮🇷
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.157:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?sni=v5p.sabermusic.ir&fp=chrome&security=tls#🇮🇷 Join+Telegram:@SolVPN 🇮🇷
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
+vless://dc764d09-375d-4697-99cf-ffe6b3b01f96@8.220.219.254:443?&type=ws&headerType=none&path=%2Fws#🇰🇷 Join+Telegram:@SolVPN 🇰🇷
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 Join+Telegram:@SolVPN 🇦🇪

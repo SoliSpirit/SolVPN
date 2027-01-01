@@ -6,10 +6,6 @@ vmess://eyJhZGQiOiIxNTEuMjQyLjMxLjEwNSIsImFpZCI6MCwiYWxwbiI6IiIsImZwIjoiIiwiaG9z
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?sni=kuruish.org&fp=chrome&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.18:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5@openai.com:2083?&security=tls&fp=unsafe&sni=mizan.testupload.ir&type=ws&headerType=none&host=mizan.testupload.ir&path=%2Fghortangooleh#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.184:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.245.174.186:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.35:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.126:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.162:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.76.233:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
@@ -20,3 +16,9 @@ vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-43.kingmna.com:31043?securit
 vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-41.kingmna.com:31041?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-17.kingmna.com:31017?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://3c681643-8151-4047-8d81-d99f6396b6d7@vh-pan-47.kingmna.com:31047?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QFNvbFZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiI3OS4xMjcuMTQxLjEyMCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.245.174.186:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.35:19999#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@g-input-1.kryvento.ir:443?sni=g-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

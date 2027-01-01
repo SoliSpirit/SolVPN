@@ -48,3 +48,4 @@ vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.157:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://7b102311-43fd-4e8f-877e-8090623c101d@www.getlucky.com:443?sni=vp60.cc.cd&type=ws&host=vp60.cc.cd&path=/TelegramðŸ‡¨ðŸ‡³+@WangCai2fp=chrome&security=tls#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
+vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@g-input-1.kryvento.ir:443?sni=g-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

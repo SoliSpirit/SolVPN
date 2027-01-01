@@ -299,3 +299,4 @@ vless://7e58699f-1d5d-4f6b-b181-cb74f0ad9509@172.64.152.23:443?path=%2F&security
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=KyKgXiDz0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=GrCxHxTj0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.9:19999#🇳🇪 Join+Telegram:@SolVPN 🇳🇪

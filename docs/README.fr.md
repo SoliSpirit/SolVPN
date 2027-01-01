@@ -7,7 +7,7 @@ Toutes les configurations: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS
 - [Toutes les configurations](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [Abonnements](../Subscribes/)
 - [Protocoles](../Protocols/)
-- [Pays](../Countrys/)
+- [Pays](../Countries/)
 
 ## ✈️ MTProto — Proxys Telegram
 

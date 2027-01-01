@@ -7,7 +7,7 @@
 - [모든 설정](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [구독](../Subscribes/)
 - [프로토콜](../Protocols/)
-- [국가](../Countrys/)
+- [국가](../Countries/)
 
 ## ✈️ MTProto — 텔레그램 프록시
 

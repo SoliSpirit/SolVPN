@@ -7,7 +7,7 @@
 - [Усі конфігурації](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [Підписки](../Subscribes/)
 - [Протоколи](../Protocols/)
-- [Країни](../Countrys/)
+- [Країни](../Countries/)
 
 ## ✈️ MTProto — Проксі Telegram
 

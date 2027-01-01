@@ -7,7 +7,7 @@ Tüm yapılandırmalar: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, S
 - [Tüm yapılandırmalar](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [Abonelikler](../Subscribes/)
 - [Protokoller](../Protocols/)
-- [Ülkeler](../Countrys/)
+- [Ülkeler](../Countries/)
 
 ## ✈️ MTProto — Telegram proxyleri
 

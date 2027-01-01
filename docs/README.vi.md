@@ -7,7 +7,7 @@ Tất cả cấu hình: V2Ray, VLESS, VMess, Trojan, Shadowsocks. HTTP, HTTPS, S
 - [Tất cả cấu hình](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [Đăng ký](../Subscribes/)
 - [Giao thức](../Protocols/)
-- [Quốc gia](../Countrys/)
+- [Quốc gia](../Countries/)
 
 ## ✈️ MTProto — Proxy Telegram
 

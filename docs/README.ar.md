@@ -7,7 +7,7 @@
 - [كل الإعدادات](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [الاشتراكات](../Subscribes/)
 - [البروتوكولات](../Protocols/)
-- [البلدان](../Countrys/)
+- [البلدان](../Countries/)
 
 ## ✈️ MTProto — بروكسيات تيليغرام
 

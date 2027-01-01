@@ -7,7 +7,7 @@
 - [همهٔ کانفیگ‌ها](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [سابسکرایب‌ها](../Subscribes/)
 - [پروتکل‌ها](../Protocols/)
-- [کشورها](../Countrys/)
+- [کشورها](../Countries/)
 
 ## ✈️ MTProto — پروکسی‌های تلگرام
 

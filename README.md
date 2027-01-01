@@ -7,7 +7,7 @@ Free V2Ray subscriptions, VLESS, VMess, Trojan and Shadowsocks configs, Telegram
 - [All configs](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [Subscriptions](Subscribes/)
 - [Protocols](Protocols/)
-- [Countries](Countrys/)
+- [Countries](Countries/)
 
 ## ✈️ MTProto — Telegram proxies
 

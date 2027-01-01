@@ -7,7 +7,7 @@
 - [すべての設定](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [サブスクリプション](../Subscribes/)
 - [プロトコル](../Protocols/)
-- [国別](../Countrys/)
+- [国別](../Countries/)
 
 ## ✈️ MTProto — Telegramプロキシ
 

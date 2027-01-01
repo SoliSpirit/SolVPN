@@ -7,7 +7,7 @@
 - [全部配置](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [订阅](../Subscribes/)
 - [协议](../Protocols/)
-- [国家](../Countrys/)
+- [国家](../Countries/)
 
 ## ✈️ MTProto — Telegram 代理
 

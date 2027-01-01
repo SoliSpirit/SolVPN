@@ -7,7 +7,7 @@
 - [सभी कॉन्फ़िगरेशन](https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt)
 - [सदस्यताएँ](../Subscribes/)
 - [प्रोटोकॉल](../Protocols/)
-- [देश](../Countrys/)
+- [देश](../Countries/)
 
 ## ✈️ MTProto — Telegram प्रॉक्सी
 

@@ -39,3 +39,4 @@ vless://7e3b3023-50f1-41ec-9830-379e19e09ee5@panel.programming-gaming.com:43586?
 vless://06fa7a86-53cf-4539-a244-69e5584acab3@217.198.190.106:10289?mode=stream-up&path=%2F&security=none&encryption=mlkem768x25519plus.native.0rtt.Tdn75y0B9C-nj-RHHmqIc7LVphD2YyOXMhQ2hDgAkAk&extra=%7B%22mode%22%3A%22stream-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&host=snapp.ir&type=xhttp#🇮🇷 Join+Telegram:@SolVPN 🇮🇷
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.2.144:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.135.225:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.70:52014?security=reality&type=raw&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

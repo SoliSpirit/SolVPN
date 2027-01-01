@@ -58,6 +58,6 @@ vless://7e58699f-1d5d-4f6b-b181-cb74f0ad9509@172.64.152.23:443?path=%2F&security
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=KyKgXiDz0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://ffcfecc9-6713-4b14-886c-d18003909e06@172.64.152.23:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=GrCxHxTj0.HaTmAnBiYaInJaHa.cOm#🏳️ Join+Telegram:@SolVPN 🏳️
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#🇻🇳 Join+Telegram:@SolVPN 🇻🇳
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#🇨🇭 Join+Telegram:@SolVPN 🇨🇭
+vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?sni=m.zoom.us&alpn=h2&fp=chrome&security=tls#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪

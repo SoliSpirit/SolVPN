@@ -313,7 +313,7 @@
       "country": "JP",
       "country_name": "Japan",
       "source": "PublicVPNList",
-      "fetched_at": 1798848315
+      "fetched_at": 1798848917
     },
     {
       "path": "OpenVPN/Countries/JP/257f4213d5a581b48cd5df55.ovpn",
@@ -537,7 +537,7 @@
       "country": "JP",
       "country_name": "Japan",
       "source": "PublicVPNList",
-      "fetched_at": 1798848315
+      "fetched_at": 1798848917
     },
     {
       "path": "OpenVPN/Countries/JP/875e5c62e4b14571304f635b.ovpn",
@@ -929,7 +929,7 @@
       "country": "KR",
       "country_name": "South Korea",
       "source": "PublicVPNList",
-      "fetched_at": 1798848315
+      "fetched_at": 1798848917
     },
     {
       "path": "OpenVPN/Countries/KR/0e951ce153f4b09272c14243.ovpn",
@@ -1188,7 +1188,7 @@
       "country": "KR",
       "country_name": "South Korea",
       "source": "PublicVPNList",
-      "fetched_at": 1798848315
+      "fetched_at": 1798848917
     },
     {
       "path": "OpenVPN/Countries/KR/8da0128654b5758170e59d56.ovpn",

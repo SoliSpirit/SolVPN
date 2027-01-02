@@ -22,3 +22,6 @@ vless://dddbbf6f-1254-4aec-80e4-15427ebf148d@help1.digikala-aparat-zula.com:443?
 vless://e3ebfeba-ad0c-48fc-86dd-751dd278ee8a@217.219.67.146:443?path=%2Fwp-admin.php%3Fed%3D2083&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=admin.mcimikbeiserver.com&fp=firefox&type=ws&allowInsecure=0&sni=admin.mcimikbeiserver.com#🇮🇷 Join+Telegram:@SolVPN 🇮🇷
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.190.171:22222?encryption=none&security=none&type=tcp#🇫🇷 Join+Telegram:@SolVPN 🇫🇷
 vless://82c2a8e3-e576-456f-bd4d-a8cc40c81222@ww.legionlord3.ir:8880?path=%2F&security=&encryption=none&type=ws#🏳️ Join+Telegram:@SolVPN 🏳️
+vless://9cbcab60-9118-4650-8334-9dc97d74ab06@188.114.98.65:2096?sni=pages.dev&type=ws&host=sonnik.pages.dev&path=/fp=firefox&security=tls#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.211.31.20:443#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIEpvaW4rVGVsZWdyYW06QFNvbFZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZWQiLCJhZGQiOiIxNzguODMuMjA5LjE1OSIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20ifQ==

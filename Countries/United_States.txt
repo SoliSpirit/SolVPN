@@ -115,3 +115,4 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@208.110.71.35:19999#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@69.30.254.115:19999#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?encryption=none&type=ws&host=d2h008me94llq4.cloudfront.net&path=/ddeb189f4c124344a2023128&security=tls&sni=d2h008me94llq4.cloudfront.net&alpn=http/1.1#🇺🇸 Join+Telegram:@SolVPN 🇺🇸
+vless://9cbcab60-9118-4650-8334-9dc97d74ab06@188.114.98.65:2096?sni=pages.dev&type=ws&host=sonnik.pages.dev&path=/fp=firefox&security=tls#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

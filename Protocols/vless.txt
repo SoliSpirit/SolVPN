@@ -44,3 +44,4 @@ vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://ad2a3c5f-689a-437a-beae-768e96757c3f@153.70.230.18:443?sni=media11139cff.juivert.ir&fp=firefox&security=tls#🇳🇱 Join+Telegram:@SolVPN 🇳🇱
 vless://89bc4e42-fd8f-48f4-8e7d-d449f1e44f57@nova28.cf.090227.xyz:443?&security=tls&fp=chrome&sni=tabs-monkey-lone-extract.trycloudflare.com&type=ws&headerType=none&host=tabs-monkey-lone-extract.trycloudflare.com&path=%2F58606909191f2088#🇨🇳 Join+Telegram:@SolVPN 🇨🇳
+vless://7618daa4-08c3-4b40-a581-c9a9457be263@120.55.99.53:5600?&type=tcp&headerType=none&path=%2F#🇺🇸 Join+Telegram:@SolVPN 🇺🇸

@@ -39,3 +39,4 @@ vless://06fa7a86-53cf-4539-a244-69e5584acab3@217.198.190.106:10289?mode=stream-u
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.2.144:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.135.225:22222?encryption=none&security=none&type=tcp#🇬🇧 Join+Telegram:@SolVPN 🇬🇧
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?sni=ov-france1.09vpn.com&type=ws&host=ov-france1.09vpn.com&path=/vless/#🇫🇷 Join+Telegram:@SolVPN 🇫🇷

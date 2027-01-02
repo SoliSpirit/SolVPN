@@ -316,3 +316,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#🇯🇵 Join+Telegram:@SolVPN 🇯🇵
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#🇯🇵 Join+Telegram:@SolVPN 🇯🇵
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#🇯🇵 Join+Telegram:@SolVPN 🇯🇵
+vless://fa2031da-273e-40da-8a06-54ab1f2b182e@172.66.0.1:443?&security=tls&fp=chrome&sni=jlq1991.pages.dev&type=ws&headerType=none&host=jlq1991.pages.dev&path=%2F%3Fed%3D2048#🇸🇬 Join+Telegram:@SolVPN 🇸🇬

@@ -1,1 +1,2 @@
 vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?&security=tls&fp=chrome&sni=v5p.sabermusic.ir&type=tcp&headerType=none&path=%2F#🇮🇷 Join+Telegram:@SolVPN 🇮🇷
+vless://e3ebfeba-ad0c-48fc-86dd-751dd278ee8a@217.219.67.146:443?path=%2Fwp-admin.php%3Fed%3D2083&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=admin.mcimikbeiserver.com&fp=firefox&type=ws&allowInsecure=0&sni=admin.mcimikbeiserver.com#🇮🇷 Join+Telegram:@SolVPN 🇮🇷

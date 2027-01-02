@@ -28,6 +28,7 @@ vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&type=ws#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=670ed9f350bd8ee0&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://fa2031da-273e-40da-8a06-54ab1f2b182e@172.66.0.1:443?&security=tls&fp=chrome&sni=jlq1991.pages.dev&type=ws&headerType=none&host=jlq1991.pages.dev&path=%2F%3Fed%3D2048#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
+vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sid=abcdef&type=tcp&headerType=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&path=%2F&security=none&encryption=none&type=xhttp#🇧🇾 Join+Telegram:@SolVPN 🇧🇾
 vless://86b7809e-f8ba-4d37-919a-b369e1db7fdb@88.99.190.68:26003?security=none&encryption=mlkem768x25519plus.native.0rtt.J2F6E2Pffh3FltzLC6ou2NouSwnBKrioXkE81gAeezo&headerType=none&type=tcp#🇩🇪 Join+Telegram:@SolVPN 🇩🇪
 vless://c8e2d425-0c38-4271-bf41-1d77566ebaa9@cdn-waw.edgeptr.org:2052?path=/&security=&encryption=none&type=ws#🏳️ Join+Telegram:@SolVPN 🏳️
@@ -60,4 +61,3 @@ vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 vless://92ab1244-9730-48d4-a899-2eb0619bd04f@152.67.211.114:58337?allowInsecure=1&sni=firefly-free-nodes-91k.pages.dev&type=ws&host=firefly-free-nodes-91k.pages.dev&path=/flow=fp=firefox&security=tls#🇨🇦 Join+Telegram:@SolVPN 🇨🇦
 vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&sid=e148f71a25c7f167&type=tcp&headerType=none#🇸🇬 Join+Telegram:@SolVPN 🇸🇬
-vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sid=abcdef&type=tcp&headerType=none#🇩🇪 Join+Telegram:@SolVPN 🇩🇪

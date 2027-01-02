@@ -4,3 +4,4 @@ vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.9:19999#🇸🇪 Join+Telegram:@SolVPN 🇸🇪
+vless://a1d2538b-b771-5cb4-645c-2d4b09e397ab@node1.piproot.gv.uy:49283?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=www.apple.com&mode=auto&path=%2Ffreenetx-reality&pbk=O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8&security=reality&sid=2e33fbe98f9bf19d&sni=www.apple.com&spx=%2F03238fca9a463b4&support-x25519mlkem768=true&type=xhttp&x_padding_bytes=100-1000#🇸🇪 Join+Telegram:@SolVPN 🇸🇪

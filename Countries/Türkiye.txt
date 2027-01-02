@@ -1,1 +1,1 @@
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&security=tls&sni=es1.efv.me&fp=chrome&insecure=0&allowInsecure=0&type=xhttp&host=es1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&mode=stream-one#🇹🇷 Join+Telegram:@SolVPN 🇹🇷
+vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&type=tcp&headerType=http&host=play.googleapis.com#🇹🇷 Join+Telegram:@SolVPN 🇹🇷
